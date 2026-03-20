@@ -1,4 +1,4 @@
-<img width="1200" height="800" alt="Heating_8-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/cad99b0b-dc42-4a3f-8d4c-7f73cf0534dc" />
+<img width="750" height="500" alt="Heating_8-Picsart-AiImageEnhancer1" src="https://github.com/user-attachments/assets/6a306b92-1895-4519-bac3-d536ef4627ee" />
 
 If you are in search of a new HVAC system, you may have deterred the idea of a heating pump because of the upfront expenses. Thankfully, _**[Washington Heat Pump Incentives](https://leadsmech.com/service-areas/washington-dc/heat-pump-services/)**_ can help you make the conversion from the gas furnace to electrical heat, offering rebates in addition.
 
