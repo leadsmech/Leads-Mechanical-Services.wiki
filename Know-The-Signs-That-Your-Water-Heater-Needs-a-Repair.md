@@ -1,4 +1,4 @@
-![Uploading Water-Heater-Installation-Washington.jpg…]()
+![Water-Heater-Installation-Washington](https://github.com/user-attachments/assets/b3c5c6da-caa5-4ef9-a47f-3f10702256ee)
 
 In places like Washington, where winters are harsh and unforgiving, having a reliable source of hot water is necessary. So, are you dealing with concerns like sudden cold showers and excess time to heat? Understanding when to replace or repair is very important.
 
