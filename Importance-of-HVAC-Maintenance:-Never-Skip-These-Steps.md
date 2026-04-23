@@ -35,7 +35,7 @@ A thorough tune-up includes cleaning, testing, and adjusting the entire system f
 
 **You Can Avoid Bigger Issues**
 
-While tuning the air conditioning system, the technicians can detect the minor issues that may lead to bigger ones if you have neglected. They can address them immediately. Air conditioners are a complex system, and small and cheap problems can grow to expensive issues if they are unaddressed. _**[Call Now](tel:2408054613)**_ to speak with a professional.
+While tuning the air conditioning system, the technicians can detect the minor issues that may lead to bigger ones if you have neglected. They can address them immediately. Air conditioners are a complex system, and small and cheap problems can grow to expensive issues if they are unaddressed. _**Call Now**_(tel:2408054613) to speak with a professional.
 
 Also, even if the system is working fine, you may notice that there are internal issues getting expanded. When you schedule maintenance, the technicians can easily notice the issues and save money on future repairs.
 
